@@ -89,3 +89,6 @@ urlpatterns = [
         name="support-tickets",
     ),
 ]
+
+def fun():
+    pass
