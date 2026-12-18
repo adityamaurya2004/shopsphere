@@ -199,3 +199,4 @@ You can register brand-new Seller and Customer accounts from `/register`, or tes
 | **Customer (Male)** | `demo_male_customer` | `male.customer@shopsphere.local` | `CustomerPass@2026` |
 # shopsphere
 # shopsphere
+# shopsphere
